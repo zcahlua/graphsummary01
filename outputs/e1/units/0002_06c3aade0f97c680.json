@@ -1,0 +1,278 @@
+{
+  "job": [
+    "P3",
+    8,
+    10,
+    [
+      "0.005",
+      "0.01",
+      "0.02",
+      "0.05"
+    ]
+  ],
+  "result": [
+    [
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "shared",
+        "bits": 0,
+        "error": 0.0010954988801756284,
+        "error_exact": "67030137100104390452085690818842498789383797105686636680/61186860446044674004581446434112685955124125781521033613489",
+        "ratio": 1.0021934006282833,
+        "ratio_exact": "61253890583144778395033532124931528453913509578626720250169/61119830308944569614129360743293843456334741984415346976809",
+        "partitions": "[[0,0,0,0],[0,0,0,0],[0,0,0,0]]",
+        "witness_counts": "[1,17]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[3,0,3]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 1
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "shared",
+        "bits": 1,
+        "error": 0.0003649974673280301,
+        "error_exact": "22316728815780544420189384061637185147663962177922879880/61142147037760350158549550127355480641482405946593269856689",
+        "ratio": 1.000730261478246,
+        "ratio_exact": "61164463766576130702969739511417117826630069908771192736569/61119830308944569614129360743293843456334741984415346976809",
+        "partitions": "[[0,0,1,1],[0,0,1,1],[0,0,1,1]]",
+        "witness_counts": "[1,17]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[1,0,1]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 8
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "shared",
+        "bits": 2,
+        "error": 0.0,
+        "error_exact": "0",
+        "ratio": 1.0,
+        "ratio_exact": "1",
+        "partitions": "[[0,1,2,3],[0,1,2,3],[0,1,2,3]]",
+        "witness_counts": "[1,1]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[0,0,0]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 1
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "center_leaf",
+        "bits": 0,
+        "error": 0.0010954988801756284,
+        "error_exact": "67030137100104390452085690818842498789383797105686636680/61186860446044674004581446434112685955124125781521033613489",
+        "ratio": 1.0021934006282833,
+        "ratio_exact": "61253890583144778395033532124931528453913509578626720250169/61119830308944569614129360743293843456334741984415346976809",
+        "partitions": "[[0,0,0,0],[0,0,0,0],[0,0,0,0]]",
+        "witness_counts": "[1,17]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[3,0,3]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 1
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "center_leaf",
+        "bits": 1,
+        "error": 0.0003649974673280301,
+        "error_exact": "22316728815780544420189384061637185147663962177922879880/61142147037760350158549550127355480641482405946593269856689",
+        "ratio": 1.000730261478246,
+        "ratio_exact": "61164463766576130702969739511417117826630069908771192736569/61119830308944569614129360743293843456334741984415346976809",
+        "partitions": "[[0,0,1,1],[0,0,1,1],[0,0,1,1]]",
+        "witness_counts": "[1,17]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[1,0,1]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 64
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "center_leaf",
+        "bits": 2,
+        "error": 0.0,
+        "error_exact": "0",
+        "ratio": 1.0,
+        "ratio_exact": "1",
+        "partitions": "[[0,1,2,3],[0,1,2,3],[0,1,2,3]]",
+        "witness_counts": "[1,1]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[0,0,0]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 1
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "independent",
+        "bits": 0,
+        "error": 0.0010954988801756284,
+        "error_exact": "67030137100104390452085690818842498789383797105686636680/61186860446044674004581446434112685955124125781521033613489",
+        "ratio": 1.0021934006282833,
+        "ratio_exact": "61253890583144778395033532124931528453913509578626720250169/61119830308944569614129360743293843456334741984415346976809",
+        "partitions": "[[0,0,0,0],[0,0,0,0],[0,0,0,0]]",
+        "witness_counts": "[1,17]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[3,0,3]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 1
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "independent",
+        "bits": 1,
+        "error": 0.0003649974673280301,
+        "error_exact": "22316728815780544420189384061637185147663962177922879880/61142147037760350158549550127355480641482405946593269856689",
+        "ratio": 1.000730261478246,
+        "ratio_exact": "61164463766576130702969739511417117826630069908771192736569/61119830308944569614129360743293843456334741984415346976809",
+        "partitions": "[[0,0,1,1],[0,0,1,1],[0,0,1,1]]",
+        "witness_counts": "[1,17]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[1,0,1]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 512
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "independent",
+        "bits": 2,
+        "error": 0.0,
+        "error_exact": "0",
+        "ratio": 1.0,
+        "ratio_exact": "1",
+        "partitions": "[[0,1,2,3],[0,1,2,3],[0,1,2,3]]",
+        "witness_counts": "[1,1]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[0,0,0]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 1
+      }
+    ],
+    [
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "shared",
+        "tolerance": "0.005",
+        "min_bits": 0
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "shared",
+        "tolerance": "0.01",
+        "min_bits": 0
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "shared",
+        "tolerance": "0.02",
+        "min_bits": 0
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "shared",
+        "tolerance": "0.05",
+        "min_bits": 0
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "center_leaf",
+        "tolerance": "0.005",
+        "min_bits": 0
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "center_leaf",
+        "tolerance": "0.01",
+        "min_bits": 0
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "center_leaf",
+        "tolerance": "0.02",
+        "min_bits": 0
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "center_leaf",
+        "tolerance": "0.05",
+        "min_bits": 0
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "independent",
+        "tolerance": "0.005",
+        "min_bits": 0
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "independent",
+        "tolerance": "0.01",
+        "min_bits": 0
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "independent",
+        "tolerance": "0.02",
+        "min_bits": 0
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "independent",
+        "tolerance": "0.05",
+        "min_bits": 0
+      }
+    ]
+  ],
+  "signature": "97131d1b02196930aa5f7ef699ccf608e19a6471edf0e46ede4934e205f8b68d"
+}

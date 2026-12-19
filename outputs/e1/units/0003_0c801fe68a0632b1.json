@@ -1,0 +1,278 @@
+{
+  "job": [
+    "P3",
+    8,
+    30,
+    [
+      "0.005",
+      "0.01",
+      "0.02",
+      "0.05"
+    ]
+  ],
+  "result": [
+    [
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "shared",
+        "bits": 0,
+        "error": 0.02754447976075397,
+        "error_exact": "2009285242049786909929745918403658505309799196405907816280/72946930183544957490529390279095142032949625518655205892289",
+        "ratio": 1.0566493360107152,
+        "ratio_exact": "74956215425594744400459136197498800538259424715061113708569/70937644941495170580599644360691483527639826322249298076009",
+        "partitions": "[[0,0,0,0],[0,0,0,0],[0,0,0,0]]",
+        "witness_counts": "[1,17]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[3,0,3]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 1
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "shared",
+        "bits": 1,
+        "error": 0.00920068443041142,
+        "error_exact": "658735704685120568393609447845047140264955310722261716568/71596380646180291148993253808536530667904781632971559792577",
+        "ratio": 1.018572246237619,
+        "ratio_exact": "72255116350865411717386863256381577808169736943693821509145/70937644941495170580599644360691483527639826322249298076009",
+        "partitions": "[[0,0,1,1],[0,0,1,1],[0,0,1,1]]",
+        "witness_counts": "[1,17]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[1,0,1]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 8
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "shared",
+        "bits": 2,
+        "error": 0.0,
+        "error_exact": "0",
+        "ratio": 1.0,
+        "ratio_exact": "1",
+        "partitions": "[[0,1,2,3],[0,1,2,3],[0,1,2,3]]",
+        "witness_counts": "[1,1]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[0,0,0]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 1
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "center_leaf",
+        "bits": 0,
+        "error": 0.02754447976075397,
+        "error_exact": "2009285242049786909929745918403658505309799196405907816280/72946930183544957490529390279095142032949625518655205892289",
+        "ratio": 1.0566493360107152,
+        "ratio_exact": "74956215425594744400459136197498800538259424715061113708569/70937644941495170580599644360691483527639826322249298076009",
+        "partitions": "[[0,0,0,0],[0,0,0,0],[0,0,0,0]]",
+        "witness_counts": "[1,17]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[3,0,3]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 1
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "center_leaf",
+        "bits": 1,
+        "error": 0.00920068443041142,
+        "error_exact": "658735704685120568393609447845047140264955310722261716568/71596380646180291148993253808536530667904781632971559792577",
+        "ratio": 1.018572246237619,
+        "ratio_exact": "72255116350865411717386863256381577808169736943693821509145/70937644941495170580599644360691483527639826322249298076009",
+        "partitions": "[[0,0,1,1],[0,0,1,1],[0,0,1,1]]",
+        "witness_counts": "[1,17]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[1,0,1]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 64
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "center_leaf",
+        "bits": 2,
+        "error": 0.0,
+        "error_exact": "0",
+        "ratio": 1.0,
+        "ratio_exact": "1",
+        "partitions": "[[0,1,2,3],[0,1,2,3],[0,1,2,3]]",
+        "witness_counts": "[1,1]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[0,0,0]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 1
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "independent",
+        "bits": 0,
+        "error": 0.02754447976075397,
+        "error_exact": "2009285242049786909929745918403658505309799196405907816280/72946930183544957490529390279095142032949625518655205892289",
+        "ratio": 1.0566493360107152,
+        "ratio_exact": "74956215425594744400459136197498800538259424715061113708569/70937644941495170580599644360691483527639826322249298076009",
+        "partitions": "[[0,0,0,0],[0,0,0,0],[0,0,0,0]]",
+        "witness_counts": "[1,17]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[3,0,3]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 1
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "independent",
+        "bits": 1,
+        "error": 0.00920068443041142,
+        "error_exact": "658735704685120568393609447845047140264955310722261716568/71596380646180291148993253808536530667904781632971559792577",
+        "ratio": 1.018572246237619,
+        "ratio_exact": "72255116350865411717386863256381577808169736943693821509145/70937644941495170580599644360691483527639826322249298076009",
+        "partitions": "[[0,0,1,1],[0,0,1,1],[0,0,1,1]]",
+        "witness_counts": "[1,17]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[1,0,1]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 512
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "independent",
+        "bits": 2,
+        "error": 0.0,
+        "error_exact": "0",
+        "ratio": 1.0,
+        "ratio_exact": "1",
+        "partitions": "[[0,1,2,3],[0,1,2,3],[0,1,2,3]]",
+        "witness_counts": "[1,1]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[0,0,0]",
+        "queries": 153,
+        "inputs": 64,
+        "candidates": 1
+      }
+    ],
+    [
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "shared",
+        "tolerance": "0.005",
+        "min_bits": 2
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "shared",
+        "tolerance": "0.01",
+        "min_bits": 1
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "shared",
+        "tolerance": "0.02",
+        "min_bits": 1
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "shared",
+        "tolerance": "0.05",
+        "min_bits": 0
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "center_leaf",
+        "tolerance": "0.005",
+        "min_bits": 2
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "center_leaf",
+        "tolerance": "0.01",
+        "min_bits": 1
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "center_leaf",
+        "tolerance": "0.02",
+        "min_bits": 1
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "center_leaf",
+        "tolerance": "0.05",
+        "min_bits": 0
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "independent",
+        "tolerance": "0.005",
+        "min_bits": 2
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "independent",
+        "tolerance": "0.01",
+        "min_bits": 1
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "independent",
+        "tolerance": "0.02",
+        "min_bits": 1
+      },
+      {
+        "graph": "P3",
+        "d": 8,
+        "amplitude": 30,
+        "mode": "independent",
+        "tolerance": "0.05",
+        "min_bits": 0
+      }
+    ]
+  ],
+  "signature": "2006f3ec86db4aea136063c42f74a76007ae82039637111dc2c5c7fe1b3c791c"
+}

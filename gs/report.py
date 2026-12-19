@@ -71,9 +71,9 @@ def summarize_stage(root, planned):
     if paired:
         write_csv(root/"paired.csv", paired)
     widths = []
-    for condition, found in by_condition.items():
+    for cond, found in by_condition.items():
         grid = sorted({r["width"] for r in planned if r["mode"]!="full" and
-                       tuple(r[k] for k in KEYS[:4])==condition[:4]})
+                       tuple(r[k] for k in KEYS[:4])==cond[:4]})
         def minimum(mode):
             if not all((mode, w) in found and found[mode, w]["complete_seeds"] for w in grid):
                 return "incomplete"
@@ -81,7 +81,7 @@ def summarize_stage(root, planned):
         for mode in sorted({m for m,w in found}):
             a,b = minimum("shared"), minimum(mode)
             saving = 1-b/a if isinstance(a,int) and isinstance(b,int) else None
-            widths.append({**dict(zip(KEYS[:4]+("scope",),condition)),
+            widths.append({**dict(zip(KEYS[:4]+("scope",),cond)),
                            "mode": mode, "shared_min": a, "mode_min": b, "saving": saving})
     if widths:
         write_csv(root/"widths.csv", widths)

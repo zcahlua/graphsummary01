@@ -1,0 +1,192 @@
+{
+  "job": [
+    "K3",
+    8,
+    10,
+    [
+      "0.005",
+      "0.01",
+      "0.02",
+      "0.05"
+    ]
+  ],
+  "result": [
+    [
+      {
+        "graph": "K3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "shared",
+        "bits": 0,
+        "error": 0.001371081829397806,
+        "error_exact": "25740066403594753753552137753338046830379691804840879708800/18773544985932802106348883279471896012989012601561629547809067",
+        "ratio": 1.0027459285515374,
+        "ratio_exact": "18799285052336396860102435417225234059819392293366470427517867/18747804919529207352595331141718557966158632909756788668100267",
+        "partitions": "[[0,0,0,0],[0,0,0,0],[0,0,0,0]]",
+        "witness_counts": "[2,8,8]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[3,3,3]",
+        "queries": 816,
+        "inputs": 64,
+        "candidates": 1
+      },
+      {
+        "graph": "K3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "shared",
+        "bits": 1,
+        "error": 0.00045632209802028026,
+        "error_exact": "8558943309122154192457630015413185039199142856910995229312/18756363862838329506787788771733971151197832052613699663329579",
+        "ratio": 1.0009130608458814,
+        "ratio_exact": "18764922806147451660980246401749384336237031195470610658558891/18747804919529207352595331141718557966158632909756788668100267",
+        "partitions": "[[0,0,1,1],[0,0,1,1],[0,0,1,1]]",
+        "witness_counts": "[2,8,8]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[1,1,1]",
+        "queries": 816,
+        "inputs": 64,
+        "candidates": 8
+      },
+      {
+        "graph": "K3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "shared",
+        "bits": 2,
+        "error": 0.0,
+        "error_exact": "0",
+        "ratio": 1.0,
+        "ratio_exact": "1",
+        "partitions": "[[0,1,2,3],[0,1,2,3],[0,1,2,3]]",
+        "witness_counts": "[1,1,1]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[0,0,0]",
+        "queries": 816,
+        "inputs": 64,
+        "candidates": 1
+      },
+      {
+        "graph": "K3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "independent",
+        "bits": 0,
+        "error": 0.001371081829397806,
+        "error_exact": "25740066403594753753552137753338046830379691804840879708800/18773544985932802106348883279471896012989012601561629547809067",
+        "ratio": 1.0027459285515374,
+        "ratio_exact": "18799285052336396860102435417225234059819392293366470427517867/18747804919529207352595331141718557966158632909756788668100267",
+        "partitions": "[[0,0,0,0],[0,0,0,0],[0,0,0,0]]",
+        "witness_counts": "[2,8,8]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[3,3,3]",
+        "queries": 816,
+        "inputs": 64,
+        "candidates": 1
+      },
+      {
+        "graph": "K3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "independent",
+        "bits": 1,
+        "error": 0.00045632209802028026,
+        "error_exact": "8558943309122154192457630015413185039199142856910995229312/18756363862838329506787788771733971151197832052613699663329579",
+        "ratio": 1.0009130608458814,
+        "ratio_exact": "18764922806147451660980246401749384336237031195470610658558891/18747804919529207352595331141718557966158632909756788668100267",
+        "partitions": "[[0,0,1,1],[0,0,1,1],[0,0,1,1]]",
+        "witness_counts": "[2,8,8]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[1,1,1]",
+        "queries": 816,
+        "inputs": 64,
+        "candidates": 512
+      },
+      {
+        "graph": "K3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "independent",
+        "bits": 2,
+        "error": 0.0,
+        "error_exact": "0",
+        "ratio": 1.0,
+        "ratio_exact": "1",
+        "partitions": "[[0,1,2,3],[0,1,2,3],[0,1,2,3]]",
+        "witness_counts": "[1,1,1]",
+        "witness_low": "[0,0,0]",
+        "witness_high": "[0,0,0]",
+        "queries": 816,
+        "inputs": 64,
+        "candidates": 1
+      }
+    ],
+    [
+      {
+        "graph": "K3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "shared",
+        "tolerance": "0.005",
+        "min_bits": 0
+      },
+      {
+        "graph": "K3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "shared",
+        "tolerance": "0.01",
+        "min_bits": 0
+      },
+      {
+        "graph": "K3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "shared",
+        "tolerance": "0.02",
+        "min_bits": 0
+      },
+      {
+        "graph": "K3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "shared",
+        "tolerance": "0.05",
+        "min_bits": 0
+      },
+      {
+        "graph": "K3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "independent",
+        "tolerance": "0.005",
+        "min_bits": 0
+      },
+      {
+        "graph": "K3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "independent",
+        "tolerance": "0.01",
+        "min_bits": 0
+      },
+      {
+        "graph": "K3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "independent",
+        "tolerance": "0.02",
+        "min_bits": 0
+      },
+      {
+        "graph": "K3",
+        "d": 8,
+        "amplitude": 10,
+        "mode": "independent",
+        "tolerance": "0.05",
+        "min_bits": 0
+      }
+    ]
+  ],
+  "signature": "9dff34abfab2ee7a2767bc599f7711d4e80bfd2e64b630c942f278980a9a083d"
+}

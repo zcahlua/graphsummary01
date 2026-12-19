@@ -1,0 +1,10 @@
+{
+  "stage": "ALL_DONE",
+  "updated_utc": "2026-12-19T20:03:00Z",
+  "gpu_id": "1",
+  "e1": {"planned": 16, "completed": 16, "failed": 0},
+  "e2": {"planned": 64, "completed": 64, "failed": 0},
+  "e3": {"planned": 48, "completed": 48, "failed": 0},
+  "e4": {"planned": 288, "completed": 288, "failed": 0},
+  "missing_total": 0
+}
