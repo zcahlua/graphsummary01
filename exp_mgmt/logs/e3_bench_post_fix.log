@@ -1,0 +1,27 @@
+单卡环境 {"device": "NVIDIA GeForce RTX 5090", "capability": [12, 0], "cuda": "12.8", "torch": "2.7.0+cu128", "python": "3.12.13", "numpy": "2.4.2", "visible": "1", "logical_device": "cuda:0", "memory_mib": 32110, "uuid": "eae979bf-7245-472f-2849-985277476d34", "system": "Linux", "settings": {"batch_size": 128, "eval_batch": 4096, "steps": 5000, "eval_every": 250, "lr": 0.001, "decay": 0.0001, "threshold": 0.01}}
+[数据] /home/data/lulei/graphsummary01/outputs/pilot/e3/P3_d16_mixture
+/home/data/lulei/graphsummary01/gs/train.py:19: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:203.)
+  self.ids[name] = torch.as_tensor(arr[name+"_ids"], device="cuda", dtype=torch.long)
+[1/1] P3_d16_mixture/h64/shared_w4_s0
+  step=250/5000 valid=3.66278 best=250
+  step=500/5000 valid=2.95818 best=500
+  step=750/5000 valid=2.65258 best=750
+  step=1000/5000 valid=2.37099 best=1000
+  step=1250/5000 valid=2.13552 best=1250
+  step=1500/5000 valid=2.23227 best=1250
+  step=1750/5000 valid=1.89911 best=1750
+  step=2000/5000 valid=2.09603 best=1750
+  step=2250/5000 valid=1.72013 best=2250
+  step=2500/5000 valid=1.65558 best=2500
+  step=2750/5000 valid=1.54723 best=2750
+  step=3000/5000 valid=1.6149 best=2750
+  step=3250/5000 valid=1.44804 best=3250
+  step=3500/5000 valid=1.48112 best=3250
+  step=3750/5000 valid=1.42752 best=3750
+  step=4000/5000 valid=1.45496 best=3750
+  step=4250/5000 valid=1.5782 best=3750
+  step=4500/5000 valid=1.33352 best=4500
+  step=4750/5000 valid=1.38356 best=4500
+  step=5000/5000 valid=1.33945 best=4500
+[完成] /home/data/lulei/graphsummary01/outputs/pilot/e3/P3_d16_mixture/h64/shared_w4_s0 threshold=0.01 tuple_pass=0.0000
+/home/data/lulei/graphsummary01/outputs/pilot/e3: 已完成 1/48 个训练任务

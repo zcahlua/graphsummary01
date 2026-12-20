@@ -1,0 +1,34 @@
+{
+  "graph": "P3",
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "d": 16,
+  "family": "box",
+  "settings": {
+    "data_seed": 20261219,
+    "train_rows": 4096,
+    "valid_rows": 512,
+    "test_rows": 128,
+    "repeats": 8,
+    "query_cap": 1024
+  },
+  "sha256": "232f0f230ce0fd2e8e04cb28661210b0803fa2200741b5d38f8f95af31092923",
+  "possible_counts": 561,
+  "evaluated_counts": 561,
+  "all_counts": true,
+  "train_queries_per_tuple": 8,
+  "valid_queries_per_tuple": 8,
+  "train_seen": 393,
+  "reserved": 112,
+  "label_seconds": 0.20794581808149815,
+  "dtype": "float64",
+  "target": "log(F) - log(F_uniform)"
+}

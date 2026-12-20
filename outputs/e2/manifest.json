@@ -1,0 +1,33 @@
+{
+  "stage": "e2",
+  "settings": {
+    "d": [
+      10,
+      20,
+      40,
+      80
+    ],
+    "graphs": [
+      "P3",
+      "K3",
+      "C4",
+      "C5",
+      "C7",
+      "K33",
+      "prism",
+      "triangle_leaves"
+    ],
+    "weights": [
+      1,
+      2,
+      4,
+      7,
+      10
+    ],
+    "backgrounds": [
+      "point",
+      "mixed"
+    ]
+  },
+  "code_sha256": "10467994511569940495c3d83855f239c7a99617eda20bed451517c6817620b5"
+}

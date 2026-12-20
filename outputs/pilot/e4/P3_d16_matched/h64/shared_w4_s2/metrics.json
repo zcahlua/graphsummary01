@@ -1,0 +1,87 @@
+{
+  "run": {
+    "graph": "P3",
+    "d": 16,
+    "family": "matched",
+    "hidden": 64,
+    "width": 4,
+    "seed": 2,
+    "mode": "shared"
+  },
+  "data_sha256": "c426e15c7ea15dc11ff67b895fffb1a037cd3cf9bc234e5f9b5143c809a7df9b",
+  "threshold": 0.01,
+  "best_step": 4750,
+  "valid_mean_worst_abs_log": 0.36171504464534665,
+  "parameters": 36741,
+  "encoder_parameters": 8708,
+  "effective_width": 4,
+  "encoder_hidden": 64,
+  "train_validation_seconds": 64.18607744155452,
+  "test_seconds": 0.03251584805548191,
+  "peak_allocated_mib": 94.61328125,
+  "peak_reserved_mib": 104.0,
+  "training": {
+    "batch_size": 128,
+    "eval_batch": 4096,
+    "steps": 5000,
+    "eval_every": 250,
+    "lr": 0.001,
+    "decay": 0.0001,
+    "threshold": 0.01
+  },
+  "metrics": {
+    "all": {
+      "queries": 561,
+      "tuples": 128,
+      "mean": 0.19090131059108895,
+      "median": 0.157979278364961,
+      "p95": 0.46357396732870804,
+      "maximum": 2.0014390708356995,
+      "point_pass": 0.031751336898395724,
+      "worst_median": 0.5526412117473489,
+      "worst_p95": 1.3123103629400767,
+      "tuple_pass": 0.0
+    },
+    "seen": {
+      "queries": 393,
+      "tuples": 128,
+      "mean": 0.19094080264295324,
+      "median": 0.15762790726497322,
+      "p95": 0.46449812286471126,
+      "maximum": 1.708839227838206,
+      "point_pass": 0.031627703562340966,
+      "worst_median": 0.5505846324966013,
+      "worst_p95": 1.2656613430778554,
+      "tuple_pass": 0.0
+    },
+    "heldout": {
+      "queries": 112,
+      "tuples": 128,
+      "mean": 0.19107414582225024,
+      "median": 0.15944218900542897,
+      "p95": 0.4614551586261101,
+      "maximum": 2.0014390708356995,
+      "point_pass": 0.03138950892857143,
+      "worst_median": 0.49765466389939317,
+      "worst_p95": 1.2791720277637746,
+      "tuple_pass": 0.0
+    },
+    "skew_top10": {
+      "queries": 58,
+      "tuples": 128,
+      "mean": 0.21353571021467196,
+      "median": 0.17948978835384663,
+      "p95": 0.5235142021558947,
+      "maximum": 1.708839227838206,
+      "point_pass": 0.03125,
+      "worst_median": 0.3837982305516523,
+      "worst_p95": 0.9748521679374403,
+      "tuple_pass": 0.0
+    }
+  },
+  "hashes": {
+    "test.npz": "ed74b1c8e66e04b505e05437844f589654c6093da9404ad12b4dc0c3169dece6",
+    "state.pt": "a3fa8b2e53e4bff676050e384805ab0d921f2880e462190b2d4e4bd6be536e90",
+    "history.csv": "9178da18c9fcc562a9f336745396db94efa0397d5e7bd5cc0753b117a0bda9b6"
+  }
+}

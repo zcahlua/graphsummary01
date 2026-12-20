@@ -1,0 +1,25 @@
+{
+  "device": "NVIDIA GeForce RTX 5090",
+  "capability": [
+    12,
+    0
+  ],
+  "cuda": "12.8",
+  "torch": "2.7.0+cu128",
+  "python": "3.12.13",
+  "numpy": "2.4.2",
+  "visible": "1",
+  "logical_device": "cuda:0",
+  "memory_mib": 32110,
+  "uuid": "eae979bf-7245-472f-2849-985277476d34",
+  "system": "Linux",
+  "settings": {
+    "batch_size": 128,
+    "eval_batch": 4096,
+    "steps": 5000,
+    "eval_every": 250,
+    "lr": 0.001,
+    "decay": 0.0001,
+    "threshold": 0.01
+  }
+}

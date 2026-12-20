@@ -1,0 +1,60 @@
+{
+  "stage": "e4",
+  "settings": {
+    "modes": [
+      "shared",
+      "role",
+      "independent",
+      "matched_shared",
+      "powers",
+      "full"
+    ],
+    "data": {
+      "data_seed": 20261219,
+      "train_rows": 4096,
+      "valid_rows": 512,
+      "test_rows": 128,
+      "repeats": 8,
+      "query_cap": 1024
+    },
+    "training": {
+      "batch_size": 128,
+      "eval_batch": 4096,
+      "steps": 5000,
+      "eval_every": 250,
+      "lr": 0.001,
+      "decay": 0.0001,
+      "threshold": 0.01
+    },
+    "grid": {
+      "graphs": [
+        "P3"
+      ],
+      "d": [
+        16
+      ],
+      "hidden": [
+        64
+      ],
+      "widths": [
+        1,
+        4,
+        16
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "families": [
+      "dir01",
+      "dir1",
+      "dir10",
+      "box",
+      "multiscale",
+      "matched"
+    ]
+  },
+  "code_sha256": "862e46cf225f34413b82289b3905f4923b9137579c067d87bd4616a03e4464b9"
+}
